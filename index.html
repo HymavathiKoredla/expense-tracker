@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Finance Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>💸 Finance</h2>
+    <p>Dashboard</p>
+    <p>Transactions</p>
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+
+    <h1>Dashboard</h1>
+
+    <!-- Cards -->
+    <div class="cards">
+      <div class="card balance">
+        <h3>Balance</h3>
+        <p>₹<span id="balance">0</span></p>
+      </div>
+
+      <div class="card income">
+        <h3>Income</h3>
+        <p>₹<span id="income">0</span></p>
+      </div>
+
+      <div class="card expense">
+        <h3>Expense</h3>
+        <p>₹<span id="expense">0</span></p>
+      </div>
+    </div>
+
+    <!-- Chart -->
+    <div class="chart-box">
+      <canvas id="chart"></canvas>
+    </div>
+
+    <!-- Form -->
+    <div class="form-box">
+      <h3>Add Transaction</h3>
+      <form id="form">
+        <input type="text" id="text" placeholder="Description" required>
+        <input type="number" id="amount" placeholder="Amount (+ / -)" required>
+        <button>Add</button>
+      </form>
+    </div>
+
+    <!-- List -->
+    <ul id="list"></ul>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
